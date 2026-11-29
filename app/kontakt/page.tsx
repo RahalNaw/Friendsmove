@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import SectionWrapper from "@/components/ui/SectionWrapper";
-import QuoteForm from "@/components/ui/QuoteForm";
+import ContactQuoteLink from "./ContactQuoteLink";
 import { PHONE, PHONE_DISPLAY, EMAIL, ADDRESS, SITE_URL } from "@/lib/seo";
 
 export const metadata: Metadata = {
@@ -200,7 +200,7 @@ export default function KontaktPage() {
 
           {/* FORM */}
           <div className="rounded-[30px] border border-white/70 bg-white/92 p-3 shadow-[0_18px_44px_rgba(6,32,20,0.10)] backdrop-blur-sm">
-            <QuoteForm />
+            <ContactQuoteLink />
           </div>
 
         </div>
