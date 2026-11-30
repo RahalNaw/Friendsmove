@@ -5,8 +5,8 @@ import { useEffect, useRef, useState } from "react";
 import { useLanguage } from "@/context/LanguageContext";
 import { translations } from "@/lib/i18n";
 import { trackEvent } from "@/lib/analytics";
+import { LEAD_URL } from "@/lib/seo";
 
-const LEAD_URL = "https://app.friendsmove.de/web/public/vue-app/lead";
 const WHATSAPP_URL = "https://wa.me/491742083291";
 
 export default function Navigation() {

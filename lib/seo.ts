@@ -16,6 +16,7 @@ export const HOTLINE = "+491742083291";
 export const HOTLINE_DISPLAY = "+49 174 2083291";
 
 export const EMAIL = "info@friendsmove.de";
+export const LEAD_URL = "https://app.friendsmove.de/web/public/vue-app/lead";
 
 export const ADDRESS = {
   street: "Jahnstraße 28A",
